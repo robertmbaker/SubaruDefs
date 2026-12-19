@@ -29,6 +29,22 @@
     <table name="Smoothed MAF" address="d2e04" />
     <table name="Engine Load" address="d2e14" />
   </table>
+  <table name="Hotstart Enrichment Decay Delay" address="c94b0" />
+  <table name="Hotstart Minimum Enrichment Limit Runtime" address="c94b2" />
+  <table name="Hotstart Maximum Non-Idle Enrichment Delay" address="c94b4" />
+  <table name="A/F #1 Learning Min Threshold" address="c981c" />
+  <table name="A/F #1 Learning Max Threshold" address="c982c" />
+  <table name="Hotstart High Enrichment Activation Threshold (Coolant Temperature)" address="c99b8" />
+  <table name="Hotstart High Enrichment Activation Threshold (Intake Air Temperature)" address="c99bc" />
+  <table name="Hotstart Low Enrichment Activation Threshold (Coolant Temperature)" address="c99c0" />
+  <table name="Hotstart Low Enrichment Activation Threshold (Minimum Intake Air Temperature)" address="c99c4" />
+  <table name="Initial Hotstart Enrichment (High)" address="c99c8" />
+  <table name="Initial Hotstart Enrichment (Low)" address="c99cc" />
+  <table name="Hotstart Minimum Enrichment (During Delay and Runtime)" address="c99d0" />
+  <table name="Hotstart Enrichment Decay Step" address="c99d4" />
+  <table name="Maximum Non-Idle Hotstart Enrichment (Post Delay)" address="c99d8" />
+  <table name="Low pulse width fuel injector compensation maximum RPM" address="c9ad0" />
+  <table name="Low pulse width fuel injector compensation maximum IPW" address="c9ad4" />
   <table name="CL Fueling Target Compensation A (Load)" address="cd0a4">
     <table name="X" address="cd04c" />
     <table name="Y" address="cd078" elements="11" />
