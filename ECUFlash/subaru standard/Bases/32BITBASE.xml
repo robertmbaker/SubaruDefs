@@ -8572,4 +8572,18 @@
 
 	<table name="MAF Adder (CPC Multiplier)" type="1D" level="1" scaling="%"/>
 
+
+	<scaling name="DisableFailsafeLoad" storagetype="bloblist">
+		<data name="disabled" value="8802"/>
+		<data name="enabled" value="0008"/>
+	</scaling>
+	<table name="Disable Failsafe Load" category="Mass Airflow / Engine Load" type="1D" scaling="DisableFailsafeLoad">
+		<description>Disables a Failsafe Load trigger. This does not disable any of the failsafe maps for fueling or boost.</description>
+	</table>
+	<table name="PID Max pressure" category="Boost Control - Turbo Dynamics" type="1D" scaling="psiabsolute">
+		<description>Max pressure that the PID loop will be enabled. After this pressure control is handled purely by WGDC tables.</description>
+	</table>
+	<table name="Boost Recovery Threshold" category="Boost Control - Limits" type="1D" scaling="psiabsolute">
+		<description>Boost pressure that the manifold must fall to after a fuel cut event before boost will resume standard function.</description>
+	</table>
 </rom>

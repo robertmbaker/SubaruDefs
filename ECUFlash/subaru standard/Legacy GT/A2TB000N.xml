@@ -16,9 +16,9 @@
   </romid>
   <include>A2TB001L</include>
   	<!-- Alpha Fuel pump duty tables -->
-	
+
 	<table name="Fuel Pump Duty" address="45CAC"/>
-	
+
   <table name="Manifold Pressure Sensor Limits (CEL)" address="d2188" />
   <table name="Primary Open Loop Fuel Map Switch (IAM)" address="c98f8" />
   <table name="Minimum Active Primary Open Loop Enrichment" address="c98fc" />
@@ -194,4 +194,9 @@
   <table name="Idle Speed Target C" address="d0a00">
     <table name="Y" address="d04ac" />
   </table>
+  <table name="Disable Failsafe Load" address="282b8"/>
+
+  <table name="PID Max pressure" address="c0728"/>
+
+  <table name="Boost Recovery Threshold" address="c9c28"/>
 </rom>
