@@ -25,6 +25,10 @@
   <table name="Front Oxygen Sensor Scaling" address="d270c">
     <table name="Y" address="d26d8" />
   </table>
+  <table name="Front AF Sensor Smoothing Table" address="d2e24">
+    <table name="Smoothed MAF" address="d2e04" />
+    <table name="Engine Load" address="d2e14" />
+  </table>
   <table name="CL Fueling Target Compensation A (Load)" address="cd0a4">
     <table name="X" address="cd04c" />
     <table name="Y" address="cd078" elements="11" />
