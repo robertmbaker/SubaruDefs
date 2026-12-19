@@ -190,4 +190,37 @@
   <table name="Idle Speed Target C" address="d0a00">
     <table name="Y" address="d04ac" />
   </table>
+  <scaling name="DisableFailsafeLoad" storagetype="bloblist">
+    <data name="disabled" value="8802"/>
+    <data name="enabled" value="0008"/>
+  </scaling>
+
+  <table name="Fuel Pump Duty" address="45cac" category="ALPHA Fuel Pump" type="2D" level="1" scaling="rawecuvalue">
+    <description>The ECU will set fuel pump duty cycle to 0%, 100%, or one of these two values.</description>
+    <table name="Fuel Pump Duty" type="Static Y Axis" elements="2">
+      <data>Medium</data>
+      <data>Low</data>
+    </table>
+  </table>
+
+  <table name="Disable Failsafe Load" address="282b8" category="Mass Airflow / Engine Load" type="1D" scaling="DisableFailsafeLoad">
+    <description>Disables a Failsafe Load trigger. This does not disable any of the failsafe maps for fueling or boost.</description>
+  </table>
+
+  <table name="PID Max pressure" address="c0728" category="Boost Control - Turbo Dynamics" type="1D" scaling="barabsolute">
+    <description>Max pressure that the PID loop will be enabled. After this pressure control is handled purely by WGDC tables.</description>
+  </table>
+
+  <table name="Boost Recovery Threshold" address="c9c28" category="Boost Control - Limits" type="1D" scaling="barabsolute">
+    <description>Boost pressure that the manifold must fall to after a fuel cut event before boost will resume standard function.</description>
+  </table>
+
+  <scaling name="ExtendedSessionUnlock" storagetype="bloblist">
+    <data name="Unlock" value="00"/>
+    <data name="Stock" value="01"/>
+  </scaling>
+
+  <table name="Extended Session Unlock (CAN)" address="97215" category="Live Tune" type="1D" level="4" scaling="ExtendedSessionUnlock">
+    <description>Compare value in the diagnostic session handler (CMP/EQ at 0x97214). Stock: requests for an extended or reprogramming session (10 02, 10 03) are refused over CAN with 0x22, so security access (27) and live-tune RAM writes (B8) stay locked. Unlock: 10 03 is accepted over CAN and opens the ROM's own security access. Normal logging is not affected.</description>
+  </table>
 </rom>

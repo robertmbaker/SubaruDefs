@@ -199,4 +199,13 @@
   <table name="PID Max pressure" address="c0728"/>
 
   <table name="Boost Recovery Threshold" address="c9c28"/>
+
+  <scaling name="ExtendedSessionUnlock" storagetype="bloblist">
+    <data name="Unlock" value="00"/>
+    <data name="Stock" value="01"/>
+  </scaling>
+
+  <table name="Extended Session Unlock (CAN)" address="97215" category="Live Tune" type="1D" level="4" scaling="ExtendedSessionUnlock">
+    <description>Compare value in the diagnostic session handler (CMP/EQ at 0x97214). Stock: requests for an extended or reprogramming session (10 02, 10 03) are refused over CAN with 0x22, so security access (27) and live-tune RAM writes (B8) stay locked. Unlock: 10 03 is accepted over CAN and opens the ROM's own security access. Normal logging is not affected.</description>
+  </table>
 </rom>
